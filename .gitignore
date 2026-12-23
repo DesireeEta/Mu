@@ -20,3 +20,9 @@ __pycache__/
 *.py[cod]
 Thumbs.db
 Desktop.ini
+
+# Android local packages and signing artifacts
+/Mu-Android-*.apk
+/Mu-Android-*.apk.idsig
+*.jks
+*.keystore

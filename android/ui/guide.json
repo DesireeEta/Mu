@@ -1,0 +1,152 @@
+{
+  "en": [
+    [
+      "AddMusic",
+      "Tap + to pick audio files, a folder or an M3U/M3U8 playlist. Tap a track to play it. Tap the bottom player to open artwork and the spectrum."
+    ],
+    [
+      "Manage",
+      "Hold a track and drag to reorder the library or favorites. Tap the checklist for multiple selection. The menu beside a track opens its details, playlist actions and removal. Audio files stay on disk."
+    ],
+    [
+      "Playlists",
+      "Import the music folder before its playlist. Only tracks already accessible to μ can be matched by path or unique file name. Export saves paths, without copying audio."
+    ],
+    [
+      "Scan",
+      "Choose folders and save to monitor them. Quick scans skip removed tracks. A full scan restores them. Only Save and scan in full mode prunes missing scanned entries. Remove missing tracks checks manual entries on demand."
+    ],
+    [
+      "Lyrics",
+      "Import a folder to match nearby covers and lyrics. Tap the artwork for lyrics. Tap a synced line to seek, scroll to preview, or use the menu to load LRC, SRT, VTT or TXT."
+    ],
+    [
+      "BackgroundPlay",
+      "Keep playing when leaving μ. Control playback from the notification or lock screen. Turn this off to pause when you leave. Choose Quit μ in the library menu to stop."
+    ],
+    [
+      "Shortcuts",
+      "Space · Play / pause\n← → · ±5 s   Ctrl + ← → · Previous / next\n↑ ↓ · Volume   M · Mute   Ctrl + F · Search   Ctrl + O · Open   Esc · Back"
+    ]
+  ],
+  "zh": [
+    [
+      "AddMusic",
+      "点击右上角 + 选择歌曲、文件夹或 M3U/M3U8 歌单。点击歌曲播放，点击底部播放条打开封面和频谱。"
+    ],
+    [
+      "Manage",
+      "长按并拖动歌曲可调整播放列表或收藏顺序。点击勾选图标可多选。歌曲旁的菜单可查看信息、加入歌单或移出列表，不会删除原文件。"
+    ],
+    [
+      "Playlists",
+      "先导入音乐文件夹，再导入歌单。μ 通过路径或唯一文件名匹配已获授权并导入的歌曲。导出只保存路径，不复制歌曲。"
+    ],
+    [
+      "Scan",
+      "选择扫描目录并保存即可监测。快速扫描跳过已移除歌曲，完整扫描可恢复。只有完整模式下的「保存并扫描」才会移除缺失的扫描条目。手动添加的条目仅在点击「移除失效歌曲」时检查。"
+    ],
+    [
+      "Lyrics",
+      "导入文件夹后可匹配同目录的封面和歌词。点击封面切换歌词，点击带时间的行跳转，滑动预览。菜单可加载 LRC、SRT、VTT 或 TXT。"
+    ],
+    [
+      "BackgroundPlay",
+      "离开 μ 后继续播放，通过通知栏或锁屏控制。关闭此项后，离开时会暂停。在播放列表菜单中选择「退出 μ」停止播放。"
+    ],
+    [
+      "Shortcuts",
+      "空格 播放或暂停　← → 前后 5 秒　Ctrl + ← → 切歌　↑ ↓ 音量　M 静音　Ctrl + F 搜索　Ctrl + O 打开　Esc 返回"
+    ]
+  ],
+  "fr": [
+    [
+      "AddMusic",
+      "Touchez + pour choisir des morceaux, un dossier ou une liste M3U/M3U8. Touchez un titre pour le lire et la barre du bas pour afficher la pochette et le spectre."
+    ],
+    [
+      "Manage",
+      "Maintenez un titre et faites-le glisser pour trier la bibliothèque ou les favoris. La liste cochée active la sélection multiple. Le menu du titre permet de voir ses détails et de gérer les listes sans supprimer de fichiers."
+    ],
+    [
+      "Playlists",
+      "Importez le dossier de musique avant la liste. μ retrouve les morceaux importés par chemin ou par nom de fichier unique. Seuls les chemins sont exportés."
+    ],
+    [
+      "Scan",
+      "Enregistrez les dossiers à surveiller. L’analyse rapide ignore les retraits, l’analyse complète les rétablit. Seule une analyse complète lancée manuellement retire les fichiers manquants détectés. Les ajouts manuels se vérifient sur demande."
+    ],
+    [
+      "Lyrics",
+      "Importez un dossier pour trouver les pochettes et les paroles. Touchez la pochette puis une ligne synchronisée pour avancer. Faites défiler pour lire ou chargez un fichier LRC, SRT, VTT ou TXT dans le menu."
+    ],
+    [
+      "BackgroundPlay",
+      "Continuez à écouter via la notification ou l’écran verrouillé. Désactivez cette option pour suspendre la lecture en arrière-plan. Quittez μ depuis le menu de la bibliothèque pour arrêter."
+    ],
+    [
+      "Shortcuts",
+      "Espace · Lecture / pause   ← → · ±5 s   Ctrl + ← → · Piste   ↑ ↓ · Volume   M · Muet   Ctrl + F · Rechercher   Ctrl + O · Ouvrir   Échap · Retour"
+    ]
+  ],
+  "ja": [
+    [
+      "AddMusic",
+      "右上の + から曲、フォルダー、M3U/M3U8 を選びます。曲をタップして再生し、下の再生バーでジャケットとスペクトルを開きます。"
+    ],
+    [
+      "Manage",
+      "ライブラリとお気に入りでは長押ししてドラッグすると並べ替えられます。チェックアイコンで複数選択し、曲のメニューで詳細の確認やリストの編集ができます。元のファイルは削除されません。"
+    ],
+    [
+      "Playlists",
+      "先に音楽フォルダーを追加してください。読み込み済みの曲をパスまたは重複しないファイル名で照合します。書き出すのはパスのみです。"
+    ],
+    [
+      "Scan",
+      "フォルダーを保存すると監視を開始します。簡易スキャンは削除済みの項目を除外し、完全スキャンは復元します。完全スキャンを手動実行したときだけ、見つからないスキャン項目を除きます。手動追加分は専用ボタンで確認します。"
+    ],
+    [
+      "Lyrics",
+      "フォルダーを追加すると近くの歌詞と画像を照合します。ジャケットで歌詞を開き、同期行をタップして移動します。スクロールでプレビューでき、メニューから LRC、SRT、VTT、TXT を選べます。"
+    ],
+    [
+      "BackgroundPlay",
+      "アプリを離れても再生し、通知とロック画面で操作できます。オフにすると離れたときに一時停止します。ライブラリのメニューから μ を終了できます。"
+    ],
+    [
+      "Shortcuts",
+      "スペース 再生・一時停止　← → ±5 秒　Ctrl + ← → 曲送り　↑ ↓ 音量　M ミュート　Ctrl + F 検索　Ctrl + O 開く　Esc 戻る"
+    ]
+  ],
+  "de": [
+    [
+      "AddMusic",
+      "Mit + fügst du Musik, Ordner oder M3U/M3U8-Listen hinzu. Tippe auf einen Titel zum Abspielen und unten auf die Leiste, um Cover und Spektrum zu sehen."
+    ],
+    [
+      "Manage",
+      "Halte Titel gedrückt und ziehe sie in die gewünschte Reihenfolge. Das Häkchen aktiviert die Mehrfachauswahl. Im Titelmenü findest du Details und Listenaktionen. Dateien bleiben erhalten."
+    ],
+    [
+      "Playlists",
+      "Importiere zuerst den Musikordner. μ erkennt importierte Titel am Pfad oder eindeutigen Dateinamen. Beim Export werden nur Pfade gespeichert."
+    ],
+    [
+      "Scan",
+      "Speichere Ordner zur Überwachung. Der schnelle Scan überspringt entfernte Titel. Der vollständige Scan stellt sie wieder her und entfernt fehlende gescannte Titel nur bei manuellem Start. Manuelle Einträge werden nur auf Wunsch geprüft."
+    ],
+    [
+      "Lyrics",
+      "Importiere den Ordner, um Bilder und Texte zu finden. Tippe auf das Cover und dann auf eine synchronisierte Zeile zum Springen. Scrolle zur Vorschau oder lade LRC, SRT, VTT oder TXT im Menü."
+    ],
+    [
+      "BackgroundPlay",
+      "Musik läuft im Hintergrund weiter. Steuere sie über die Benachrichtigung oder den Sperrbildschirm. Ohne diese Option pausiert μ beim Verlassen. Beende μ im Bibliotheksmenü."
+    ],
+    [
+      "Shortcuts",
+      "Leertaste · Wiedergabe / Pause   ← → · ±5 s   Strg + ← → · Titel   ↑ ↓ · Lautstärke   M · Stumm   Strg + F · Suchen   Strg + O · Öffnen   Esc · Zurück"
+    ]
+  ]
+}
