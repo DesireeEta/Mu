@@ -1,0 +1,39 @@
+μ 1.0 · Local music player
+
+Getting started
+    Choose Add music or drop files, folders or an M3U/M3U8 playlist into the window. Add folder imports subfolders once. Click a track to play it, or choose Play all to start at the top.
+    To change the language, open Settings at the top left, choose a language beside the globe and click Save. Cancel discards unsaved changes. English is the default.
+    Click the cover or track title to see lyrics and the live spectrum. Click Back or press Esc to return. Open the … menu beside the library tabs for help, export or Quit μ.
+
+Library and playlists
+    Search by title, file name, artist or album. Press Enter to play the results. Drag tracks to reorder the library and favorites independently. The … menu also lets you sort by folder.
+    Click the heart to save a favorite. Use + to add a track to a playlist, or Manage to select several. Create lists under Playlists. Removing tracks from the library keeps files, favorites and playlists. Right-click a favorite to restore it to the library.
+    Import local paths from other players by exporting an M3U8 playlist first. Export current list saves paths only.
+
+Scanning folders
+    Open Settings → Scan to add folders for regular scans. No folders are selected initially. Automatic scanning runs at startup and when folders change. Choose Folders in the library to browse scanned tracks.
+    Quick scan adds new tracks and skips those you removed. Full scan updates tags and restores removed tracks. Only Save and scan in full mode removes missing scanned tracks from accessible folders.
+    Remove missing tracks checks manually added tracks once. It removes only missing entries from the library and keeps files, favorites and playlists. It runs immediately, independently of Save or Cancel.
+
+Lyrics and artwork
+    Place an LRC, SRT, VTT or TXT file beside the music with the same base name. Embedded lyrics are also supported. Click Load lyrics or drop a lyrics file to choose one. The … menu can restore automatic matching.
+    Click a timed line to seek. Scrolling previews lyrics without seeking. Click Follow or press Esc to return. In Settings → Lyrics, turn off automatic return or set the delay from 0.5 to 15 seconds. The default is 3 seconds.
+    Under Appearance, choose a theme or edit the colors and blurred background. Embedded artwork takes priority. Temporary artwork uses random images from a folder without changing audio files. Otherwise μ looks for local covers and falls back to a record graphic.
+
+Playback and background
+    Click or drag the progress bar to seek. The speaker toggles mute. Initial volume is 45%. The mode button cycles through repeat all, repeat one, shuffle and play in order. Click the audio format to inspect and copy file details.
+    By default, × hides μ and music keeps playing. Click the tray icon to restore the window. Right-click for playback controls or Quit μ. Change this behavior under Settings → Background.
+
+Shortcuts
+    Space    Play or pause
+    Ctrl + ← / →    Previous or next track
+    ← / →    Seek back or forward 5 seconds
+    ↑ / ↓    Change volume
+    M    Mute or unmute
+    Ctrl + O    Add music or a playlist
+    Ctrl + F    Search the current list
+    Esc    Close a panel, exit selection or preview, go back or clear search
+
+Files and settings
+    MP3, FLAC, WAV, M4A (AAC), WMA and AIFF have been tested. Playback depends on system codecs. OGG, Opus, APE and CUE splitting are not supported.
+    Windows x64 requires .NET 10 Desktop Runtime. Keep TagLibSharp.dll beside μ.exe. Lists, preferences and playback position are saved in %LOCALAPPDATA%\μ\播放记录.json. Playback stays paused on restart.

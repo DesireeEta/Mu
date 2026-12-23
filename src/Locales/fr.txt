@@ -1,0 +1,39 @@
+μ 1.0 · Lecteur de musique locale
+
+Premiers pas
+    Cliquez sur « Ajouter des titres » ou déposez des fichiers, dossiers ou listes M3U/M3U8 dans la fenêtre. « Ajouter un dossier » importe aussi ses sous-dossiers une seule fois. Cliquez sur un titre ou sur « Tout lire ».
+    Pour changer de langue, ouvrez « Paramètres » en haut à gauche, choisissez une langue à côté du globe et cliquez sur « Enregistrer ». « Annuler » abandonne les modifications. La langue par défaut est l’anglais.
+    Cliquez sur la pochette ou le titre pour voir les paroles et le spectre en temps réel. « Retour » ou Échap permet de revenir à la liste. Le menu … propose l’aide, l’export et « Quitter μ ».
+
+Bibliothèque et listes
+    Recherchez un titre, un nom de fichier, un artiste ou un album. Appuyez sur Entrée pour lire les résultats. Faites glisser les titres pour réorganiser séparément la bibliothèque et les favoris. Le menu … permet de trier par dossier.
+    Cliquez sur le cœur pour ajouter un favori. Créez une liste dans « Listes », puis utilisez + ou « Gérer » pour y ajouter un ou plusieurs titres. Retirer un titre de la bibliothèque conserve le fichier, les favoris et les listes. Un clic droit sur un favori permet de le rétablir dans la bibliothèque.
+    Pour transférer une liste, exportez-la au format M3U8 puis déposez-la dans μ. L’export conserve seulement les chemins des fichiers locaux.
+
+Analyse des dossiers
+    Dans « Paramètres → Analyse », ajoutez les dossiers à surveiller. Aucun dossier n’est prédéfini. L’analyse automatique se lance au démarrage et à chaque modification. La vue « Dossiers » regroupe les titres analysés.
+    L’analyse rapide ajoute les nouveautés et ignore les titres retirés. L’analyse complète actualise les tags et rétablit les titres retirés. Seule l’action « Enregistrer et analyser » en mode complet retire les titres analysés devenus introuvables dans les dossiers accessibles.
+    « Retirer les titres introuvables » vérifie les ajouts manuels une fois. Seules les entrées sans fichier sont retirées de la bibliothèque. Les favoris, listes et fichiers sont conservés. L’action est immédiate et indépendante de l’enregistrement des paramètres.
+
+Paroles et pochettes
+    Placez un fichier LRC, SRT, VTT ou TXT du même nom à côté du fichier audio. μ lit aussi les paroles intégrées. Cliquez sur « Charger » ou déposez un fichier de paroles. Le menu … réactive la recherche automatique.
+    Cliquez sur une ligne synchronisée pour l’écouter. Le défilement permet de lire la suite sans changer la position. Cliquez sur « Suivre » ou appuyez sur Échap pour revenir. Dans « Paroles », désactivez le retour automatique ou réglez son délai de 0,5 à 15 secondes. Le délai initial est de 3 secondes.
+    Dans « Apparence », choisissez un thème, personnalisez les couleurs et le flou. La pochette intégrée est prioritaire. Les pochettes temporaires sont tirées au hasard dans le dossier choisi sans modifier les fichiers audio. Sinon, μ cherche une image locale ou affiche un disque.
+
+Lecture et arrière-plan
+    Cliquez sur la barre de lecture ou faites glisser le curseur. Le volume initial est de 45 %. Le bouton de mode alterne entre répétition de la liste, répétition du titre, lecture aléatoire et lecture dans l’ordre. Cliquez sur le format pour afficher et copier les détails du fichier.
+    Par défaut, × masque la fenêtre et la musique continue. Cliquez sur μ dans la zone de notification pour revenir. Un clic droit donne accès aux commandes et à « Quitter μ ». Ce comportement se règle dans « Arrière-plan ».
+
+Raccourcis
+    Espace    Lecture ou pause
+    Ctrl + ← / →    Titre précédent ou suivant
+    ← / →    Reculer ou avancer de 5 secondes
+    ↑ / ↓    Régler le volume
+    M    Couper ou rétablir le son
+    Ctrl + O    Ajouter de la musique ou une liste
+    Ctrl + F    Rechercher dans la liste
+    Échap    Fermer, quitter la sélection ou l’aperçu, revenir ou effacer la recherche
+
+Fichiers et paramètres
+    Les formats MP3, FLAC, WAV, M4A (AAC), WMA et AIFF ont été testés. La lecture dépend des codecs du système. Les formats OGG, Opus, APE et la découpe CUE ne sont pas pris en charge.
+    Windows x64 nécessite .NET 10 Desktop Runtime. Gardez TagLibSharp.dll à côté de μ.exe. Les listes, les réglages et la position sont enregistrés dans %LOCALAPPDATA%\μ\播放记录.json. Au redémarrage, la lecture reste en pause.

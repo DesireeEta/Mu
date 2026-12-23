@@ -1,0 +1,39 @@
+μ 1.0 · Lokaler Musikplayer
+
+Erste Schritte
+    Wählen Sie „Musik hinzufügen“ oder ziehen Sie Dateien, Ordner oder M3U- und M3U8-Playlists in das Fenster. „Ordner hinzufügen“ liest auch Unterordner einmalig ein. Klicken Sie auf einen Titel oder auf „Alle abspielen“.
+    Die Sprache ändern Sie oben links in den Einstellungen. Wählen Sie neben dem Globus eine Sprache und klicken Sie auf „Speichern“. „Abbrechen“ verwirft die Änderungen. Die Standardsprache ist Englisch.
+    Ein Klick auf Cover oder Titel zeigt Liedtext und Live-Spektrum. Mit „Zurück“ oder Esc gelangen Sie zur Liste. Im Menü … finden Sie die Anleitung, den Export und „μ beenden“.
+
+Mediathek und Playlists
+    Suchen Sie nach Titel, Dateiname, Interpret oder Album. Eingabe spielt die Treffer ab. Ziehen Sie Titel an die gewünschte Stelle. Mediathek und Favoriten speichern die Reihenfolge getrennt. Im Menü … können Sie nach Ordner sortieren.
+    Das Herz markiert Favoriten. Legen Sie unter „Playlists“ eine neue Liste an und fügen Sie über + oder „Verwalten“ einzelne oder mehrere Titel hinzu. Das Entfernen aus der Mediathek lässt Dateien, Favoriten und Playlists unverändert. Mit einem Rechtsklick holen Sie Favoriten in die Mediathek zurück.
+    Für den Umzug aus einem anderen Player exportieren Sie dort eine M3U8-Datei und ziehen diese in μ. Beim Export werden nur lokale Dateipfade gespeichert.
+
+Musikordner einlesen
+    Unter „Einstellungen → Scan“ legen Sie Ordner zur Überwachung fest. Anfangs ist kein Ordner eingerichtet. Der automatische Scan läuft beim Start und bei Änderungen. Die Ansicht „Ordner“ zeigt die eingelesenen Titel.
+    Der Schnellscan fügt neue Titel hinzu und überspringt entfernte Titel. Ein vollständiger Scan aktualisiert Tags und stellt entfernte Titel wieder her. Nur „Speichern und scannen“ im vollständigen Modus entfernt fehlende eingelesene Titel aus erreichbaren Ordnern.
+    „Fehlende Titel entfernen“ prüft manuell hinzugefügte Titel einmalig. Nur Einträge ohne Datei werden aus der Mediathek entfernt. Dateien, Favoriten und Playlists bleiben erhalten. Die Aktion wird sofort ausgeführt, unabhängig von „Speichern“ oder „Abbrechen“.
+
+Liedtext und Cover
+    Legen Sie eine LRC-, SRT-, VTT- oder TXT-Datei mit demselben Basisnamen neben die Audiodatei. Auch eingebettete Texte werden gelesen. Nutzen Sie „Text laden“ oder ziehen Sie eine Textdatei ins Fenster. Im Menü … stellen Sie die automatische Suche wieder her.
+    Klicken Sie auf eine synchronisierte Zeile, um dorthin zu springen. Scrollen ändert die Wiedergabeposition nicht. Mit „Folgen“ oder Esc kehren Sie zurück. Unter „Liedtext“ können Sie die automatische Rückkehr deaktivieren oder die Wartezeit von 0,5 bis 15 Sekunden einstellen. Voreingestellt sind 3 Sekunden.
+    Unter „Design“ wählen Sie Farben, Thema und Hintergrundunschärfe. Eingebettete Cover haben Vorrang. Temporäre Cover stammen zufällig aus dem gewählten Ordner, ohne Audiodateien zu verändern. Sonst sucht μ lokale Bilder oder zeigt eine Schallplatte.
+
+Wiedergabe und Hintergrund
+    Klicken oder ziehen Sie auf der Zeitleiste, um zu springen. Die Lautstärke steht anfangs auf 45 %. Über den Modus wechseln Sie zwischen Listenwiederholung, Titelwiederholung, Zufall und der Reihe nach. Ein Klick auf das Audioformat zeigt kopierbare Dateiinformationen.
+    Standardmäßig blendet × das Fenster aus und die Musik läuft weiter. Ein Klick auf μ im Infobereich öffnet das Fenster. Ein Rechtsklick zeigt die Steuerung und „μ beenden“. Unter „Hintergrund“ ändern Sie dieses Verhalten.
+
+Tastenkürzel
+    Leertaste    Abspielen oder pausieren
+    Strg + ← / →    Voriger oder nächster Titel
+    ← / →    5 Sekunden zurück oder vor
+    ↑ / ↓    Lautstärke ändern
+    M    Ton aus oder ein
+    Strg + O    Musik oder Playlist hinzufügen
+    Strg + F    Aktuelle Liste durchsuchen
+    Esc    Fensterbereich schließen, Auswahl oder Vorschau beenden, zurückgehen oder Suche löschen
+
+Dateien und Einstellungen
+    Getestet wurden MP3, FLAC, WAV, M4A (AAC), WMA und AIFF. Die Wiedergabe hängt von den Systemcodecs ab. OGG, Opus, APE und CUE-Aufteilung werden nicht unterstützt.
+    Für Windows x64 ist die .NET 10 Desktop Runtime erforderlich. Lassen Sie TagLibSharp.dll neben μ.exe. Listen, Einstellungen und Wiedergabeposition werden unter %LOCALAPPDATA%\μ\播放记录.json gespeichert. Nach einem Neustart bleibt die Wiedergabe pausiert.

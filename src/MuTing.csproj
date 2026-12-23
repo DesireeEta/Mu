@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>μ</AssemblyName>
+    <Product>μ</Product>
+    <Version>1.0.0</Version>
+    <InformationalVersion>1.0</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Title>μ</Title>
+    <Description>μ · Local music player</Description>
+    <RootNamespace>MuTing</RootNamespace>
+    <ApplicationIcon>Assets/app.ico</ApplicationIcon>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <DebugType>none</DebugType>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>false</EnableCompressionInSingleFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms"/>
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1"/>
+    <PackageReference Include="NAudio.WinMM" Version="2.2.1"/>
+    <PackageReference Include="TagLibSharp" Version="2.3.0"/>
+    <Resource Include="Assets/app.ico"/>
+    <Content Include="使用说明.txt" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true"/>
+    <Content Include="第三方许可.txt" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true"/>
+    <EmbeddedResource Include="Locales/*.json" WithCulture="false" LogicalName="Locale.%(Filename)"/>
+    <EmbeddedResource Include="Locales/*.txt" WithCulture="false" LogicalName="Guide.%(Filename)"/>
+    <EmbeddedResource Include="使用说明.txt" LogicalName="Guide.zh"/>
+  </ItemGroup>
+  <Target Name="KeepTagLibReplaceable" BeforeTargets="_ComputeFilesToBundle">
+    <ItemGroup>
+      <ResolvedFileToPublish Update="@(ResolvedFileToPublish)" Condition="'%(Filename)' == 'TagLibSharp'">
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      </ResolvedFileToPublish>
+    </ItemGroup>
+  </Target>
+</Project>

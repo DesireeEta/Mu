@@ -1,0 +1,22 @@
+# 本地构建、验证记录和包缓存
+/.build/
+bin/
+obj/
+*.csproj.nuget.g.*
+*_wpftmp.csproj
+
+# 本机发布副本、压缩包和历史备份
+/μ/
+/μ-Windows-*.zip
+/旧版备份/
+
+# IDE 与 Python 本地环境
+.vs/
+.idea/
+*.user
+*.suo
+.venv/
+__pycache__/
+*.py[cod]
+Thumbs.db
+Desktop.ini
