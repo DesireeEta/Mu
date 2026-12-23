@@ -14,10 +14,16 @@
 
 | Category | Support |
 | --- | --- |
-| System | Windows x64 with the .NET 10 Desktop Runtime |
+| System | Windows x64 with the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Select **Windows x64** under **.NET Desktop Runtime**. |
 | Interface and help | English (default), Simplified Chinese, French, Japanese, and German. Change the language in **Settings → Language**. |
 | Audio | MP3, FLAC, WAV, M4A (AAC), WMA, and AIFF. Playback depends on the codecs available in Windows. |
 | Playlists | Import M3U and M3U8 playlists with local file paths. Export to M3U8. |
 | Lyrics and subtitles | Embedded lyrics and external LRC, SRT, VTT, and TXT files |
 
 OGG, Opus, APE, and CUE track splitting are not supported.
+
+## Dependencies
+
+The Windows release includes [NAudio 2.2.1](https://github.com/naudio/NAudio) and [TagLibSharp 2.3.0](https://github.com/mono/taglib-sharp). You don't need to install them separately. See [third-party licenses](src/第三方许可.txt).
+
+To build μ from source, install the [.NET 10 SDK for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
